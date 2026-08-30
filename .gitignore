@@ -1,5 +1,8 @@
-_site
-.sass-cache
-.jekyll-cache
+_site/
+.jekyll-cache/
+.bundle/
+vendor/
+.sass-cache/
+*.gem
+.DS_Store
 .jekyll-metadata
-vendor
