@@ -6,10 +6,6 @@ categories: [General]
 tags: [welcome, blog]
 ---
 
-# Welcome!
-
-Welcome to my technical blog.
-
 I'll use this website to document the projects I'm
 working on, problems I encounter, solutions I discover,
 and things I learn along the way.
