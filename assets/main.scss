@@ -2,4 +2,264 @@
 ---
 
 @import "minima";
-@import "custom";
+
+/* =========================================================
+   Dhruv Vyas — Technical Blog Theme
+   Deep Graphite + Electric Cyan + Signal Amber
+   ========================================================= */
+
+/* ---------- Color Palette ---------- */
+
+$bg: #0D1117;
+$surface: #161B22;
+$text: #E6EDF3;
+$text-muted: #8B949E;
+$link: #39D0D8;
+$link-hover: #67E8F9;
+$accent: #F2B84B;
+$border: #30363D;
+$code-bg: #090D12;
+
+/* ---------- Base ---------- */
+
+html {
+  background: $bg;
+}
+
+body {
+  background: $bg;
+  color: $text;
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Helvetica,
+    Arial,
+    sans-serif;
+  line-height: 1.7;
+}
+
+/* ---------- Main Content ---------- */
+
+.page-content {
+  background: $bg;
+  padding: 60px 0;
+}
+
+.wrapper {
+  max-width: 1000px;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+  background: $bg;
+  border-top: 0;
+  border-bottom: 1px solid $border;
+}
+
+.site-title,
+.site-title:visited {
+  color: $text;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.site-title:hover {
+  color: $link;
+}
+
+.site-nav {
+  background: $bg;
+}
+
+.site-nav .page-link {
+  color: $text-muted;
+}
+
+.site-nav .page-link:hover {
+  color: $link;
+}
+
+/* ---------- Headings ---------- */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: $text;
+  font-weight: 650;
+  letter-spacing: -0.3px;
+}
+
+h1 {
+  font-size: 2.2rem;
+}
+
+h2 {
+  margin-top: 2.5rem;
+}
+
+/* ---------- Links ---------- */
+
+a {
+  color: $link;
+  text-decoration: none;
+}
+
+a:visited {
+  color: $link;
+}
+
+a:hover {
+  color: $link-hover;
+  text-decoration: underline;
+}
+
+/* ---------- Blog List ---------- */
+
+.post-list-simple {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+
+.post-list-simple li {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.post-list-simple li span {
+  color: $text-muted;
+  font-family:
+    "SFMono-Regular",
+    Consolas,
+    "Liberation Mono",
+    Menlo,
+    monospace;
+  font-size: 0.9rem;
+}
+
+/* ---------- Post Meta ---------- */
+
+.post-meta {
+  color: $text-muted;
+}
+
+.post-link {
+  color: $link;
+}
+
+.post-link:hover {
+  color: $link-hover;
+}
+
+/* ---------- Code ---------- */
+
+code {
+  color: $accent;
+  background: $code-bg;
+  border: 1px solid $border;
+  border-radius: 4px;
+  padding: 2px 5px;
+}
+
+pre {
+  background: $code-bg;
+  border: 1px solid $border;
+  border-radius: 6px;
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+pre code {
+  color: $text;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+/* ---------- Blockquotes ---------- */
+
+blockquote {
+  color: $text-muted;
+  border-left: 3px solid $accent;
+  padding-left: 1rem;
+  font-style: normal;
+}
+
+/* ---------- Horizontal Rules ---------- */
+
+hr {
+  border: 0;
+  border-top: 1px solid $border;
+  margin: 2.5rem 0;
+}
+
+/* ---------- Tables ---------- */
+
+table {
+  color: $text;
+  border-color: $border;
+}
+
+th {
+  background: $surface;
+  color: $text;
+}
+
+td,
+th {
+  border-color: $border;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  background: $bg;
+  border-top: 1px solid $border;
+  color: $text-muted;
+}
+
+.footer-heading {
+  color: $text;
+}
+
+.footer-col-wrapper {
+  color: $text-muted;
+}
+
+/* ---------- Selection ---------- */
+
+::selection {
+  background: $link;
+  color: $bg;
+}
+
+/* ---------- Blog Page ---------- */
+
+.post-list-simple a {
+  font-weight: 500;
+}
+
+.post-list-simple a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Mobile ---------- */
+
+@media screen and (max-width: 600px) {
+  .page-content {
+    padding: 40px 0;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .post-list-simple li {
+    margin-bottom: 1rem;
+  }
+}

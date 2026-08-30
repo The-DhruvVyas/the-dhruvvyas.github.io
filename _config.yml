@@ -40,9 +40,9 @@ plugins:
 
 # Minima settings
 header_pages:
-  - about.markdown
   - projects.md
   - blog.md
+  - about.markdown
 
 show_excerpts: true
 
