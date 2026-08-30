@@ -1,58 +1,48 @@
 ---
 layout: page
-title: Projects
+title: Project Index
 permalink: /projects/
 ---
 
-<!-- # Projects -->
+Selected engineering work. Each record states the system, the technical scope,
+and its present status without treating prototypes as finished products.
 
-A collection of my work in embedded systems, electronics,
-embedded Linux and software.
+<div class="record">
+<h2>ESP32-S3 voice interface</h2>
+<div class="record-meta">ESP32-S3 · ESP-IDF · I2S · WebSocket · Gemini Live</div>
 
-## ESP32 Gemini Voice Assistant
+Real-time voice interface integrating microphone capture, network transport,
+and speaker output on an ESP32-S3.
 
-A real-time voice assistant built using an ESP32-S3,
-microphone, speaker and Gemini Live.
+**Status:** Active development
+</div>
 
-**Technologies**
+<div class="record">
+<h2>Embedded Linux and Yocto</h2>
+<div class="record-meta">Linux · Yocto · BitBake · ARM · Qualcomm</div>
 
-ESP-IDF · ESP32-S3 · I2S · WebSocket · Gemini
+Build-system and platform work covering image creation, SDKs, recipes,
+configuration, and target-side diagnosis.
 
-[View project →](#)
+**Status:** Ongoing study and implementation
+</div>
 
----
+<div class="record">
+<h2>Bluetooth communication</h2>
+<div class="record-meta">Bluetooth Classic · BLE · GATT · UART</div>
 
-## Embedded Linux / Yocto
+Communication experiments between embedded devices, including GATT service
+design, serial transport, connection behavior, and protocol testing.
 
-Experiments and development with embedded Linux,
-Yocto Project and Qualcomm-based platforms.
+**Status:** Experimental
+</div>
 
-**Technologies**
+<div class="record">
+<h2>Low-cost RF links</h2>
+<div class="record-meta">433 MHz · ASK/OOK · MCU · RF</div>
 
-Linux · Yocto · BitBake · Qualcomm · ARM
+Bench experiments with simple radio links, framing, receiver behavior, and
+reliability under practical conditions.
 
-[View project →](#)
-
----
-
-## Bluetooth Communication
-
-Development and testing of Bluetooth Classic and
-BLE GATT communication between embedded devices.
-
-**Technologies**
-
-Bluetooth Classic · BLE · GATT · UART
-
-[View project →](#)
-
----
-
-## RF Communication
-
-Experiments with low-cost RF communication,
-including 433 MHz ASK/OOK systems.
-
-**Technologies**
-
-433 MHz · ASK/OOK · MCU · RF
+**Status:** Experimental
+</div>

@@ -1,67 +1,31 @@
 ---
-layout: home
+layout: page
+title: Dhruv Vyas
 ---
 
-# Hi, I'm Dhruv Vyas 👋
+Embedded systems engineer working across firmware, electronics,
+embedded Linux, and device communication.
 
-## Embedded Systems Engineer
+This site is a working notebook. It contains project records, implementation
+notes, debugging observations, and explanations written after the work is done.
 
-I build **embedded systems, firmware, Linux-based devices
-and connected hardware**.
+## Current areas of work
 
-My work spans from microcontrollers and electronics to
-embedded Linux and wireless communication.
+- Microcontroller firmware with ESP32, ESP-IDF, C, and C++
+- Embedded Linux, Yocto, BitBake, and ARM platforms
+- Bluetooth Classic, BLE, UART, SPI, I2C, CAN, and RF
+- Audio systems, connected devices, and hardware debugging
 
----
+## Notebook
 
-## What I Work With
+{% assign recent_posts = site.posts | slice: 0, 5 %}
+<ul class="post-list-simple">
+{% for post in recent_posts %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+{% endfor %}
+</ul>
 
-**Embedded**
-
-ESP32 · ESP-IDF · ARM · Embedded C/C++
-
-**Linux**
-
-Embedded Linux · Yocto · BitBake · Shell
-
-**Communication**
-
-Bluetooth · BLE · UART · SPI · I2C · CAN · RF
-
-**Other**
-
-IoT · Audio · Hardware Debugging · Electronics
-
----
-
-## Featured Projects
-
-### 🎙️ ESP32 Gemini Voice Assistant
-
-A real-time AI voice assistant using ESP32-S3,
-microphone, speaker and Gemini Live.
-
-[View Projects →](/projects/)
-
-### 🐧 Embedded Linux & Yocto
-
-Working with embedded Linux systems, Yocto builds,
-SDKs and ARM-based platforms.
-
-[View Projects →](/projects/)
-
-### 📡 Wireless Communication
-
-Experiments with Bluetooth, BLE, RF and
-low-level communication protocols.
-
-[View Projects →](/projects/)
-
----
-
-## Latest Posts
-
-I'll be writing about things I build, problems I solve,
-and things I learn while working with embedded systems.
-
-[Read the Blog →](/blog/)
+[All notes]({{ '/blog/' | relative_url }}) · [Project index]({{ '/projects/' | relative_url }})

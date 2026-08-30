@@ -1,16 +1,17 @@
 ---
 layout: page
-title: Blog
+title: Notebook
 permalink: /blog/
 ---
 
-<h1>Blog Posts</h1>
+Technical notes from projects, experiments, failures, and investigations.
+Entries are listed by publication date.
 
 <ul class="post-list-simple">
 {% for post in site.posts %}
   <li>
-    <span>{{ post.date | date: "%d %b %Y" }}</span>
-    » <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
   </li>
 {% endfor %}
 </ul>

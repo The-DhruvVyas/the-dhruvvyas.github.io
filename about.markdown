@@ -1,43 +1,29 @@
 ---
 layout: page
-title: About Me
+title: About
 permalink: /about/
 ---
 
-<!-- # About Me -->
+I am Dhruv Vyas, an embedded systems engineer interested in the boundary
+between hardware, firmware, and operating systems.
 
-Hi, I'm **Dhruv Vyas**.
+My work focuses on understanding complete systems: how signals enter the
+hardware, how firmware controls the device, how data moves across interfaces,
+and how failures can be measured and isolated.
 
-I'm interested in building things that combine hardware,
-firmware and software.
+## Working areas
 
-My main areas of interest are embedded systems,
-embedded Linux, wireless communication and IoT.
+- Embedded C and C++ on ESP32 and ARM microcontrollers
+- ESP-IDF and peripheral-level firmware
+- Embedded Linux, Yocto, BitBake, and system integration
+- Bluetooth Classic, BLE, UART, SPI, I2C, CAN, and RF
+- Audio systems, electronics, and hardware debugging
 
-## Technical Interests
+## About this notebook
 
-- ESP32 / ESP-IDF
-- Embedded C / C++
-- Embedded Linux
-- Yocto Project
-- Bluetooth Classic / BLE
-- UART / SPI / I2C
-- CAN
-- RF communication
-- IoT
-- Audio systems
-- Hardware debugging
+I use this site to preserve useful engineering context: design decisions,
+test results, unexpected behavior, debugging procedures, and lessons that can
+be reused in later work. Notes may describe incomplete experiments; where
+relevant, their status and limitations are stated explicitly.
 
-## What I Build
-
-I enjoy working on projects where hardware and software
-meet — from low-level microcontroller firmware to
-Linux-based embedded systems.
-
-This website is where I document my projects,
-experiments, troubleshooting and things I learn.
-
-## Find Me
-
-- [GitHub](https://github.com/the-dhruvvyas)
-- [LinkedIn](https://www.linkedin.com/)
+[GitHub](https://github.com/the-dhruvvyas)
